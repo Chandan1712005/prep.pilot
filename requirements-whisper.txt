@@ -1,4 +1,0 @@
--e "C:/Users/Chandan N/Downloads/whisper-main/whisper-main"
-fastapi>=0.110.0
-uvicorn[standard]>=0.23.0
-python-multipart>=0.0.6
